@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Aeon Flux · VR game support and privacy</title>
+  <meta name="description" content="Find controls, privacy information and deletion instructions for AeonVR Interaction Framework 2027 on Meta Quest 3 and 3S, plus policies for earlier VR games.">
+  <meta name="theme-color" content="#061522">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23061522'/%3E%3Cpath d='M4 26L16 5L28 26M9 18H23M13 26L16 20L19 26' fill='none' stroke='%2371e9dc' stroke-width='2.5'/%3E%3C/svg%3E">
+  <link rel="canonical" href="https://aeon2418.github.io/">
+  <meta property="og:title" content="Aeon Flux · VR game support and privacy">
+  <meta property="og:image" content="https://aeon2418.github.io/aeonvr-2027/cover-compact.png">
+  <style>
+    *{box-sizing:border-box}
+    :root{color-scheme:dark;--paper:#061522;--line:#253d4e;--sub:#b0c6d5;--link:#71e9dc}
+    body{margin:0;background:var(--paper);color:#f4f9ff;font:1rem/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+    main,header,footer{max-width:68rem;margin:auto;padding-inline:clamp(1rem,4vw,2.5rem)}
+    a{color:var(--link);text-underline-offset:.22em;overflow-wrap:anywhere}
+    a:focus-visible,summary:focus-visible{outline:3px solid #ffd08a;outline-offset:5px}
+    a:hover{text-decoration:underline}
+    header,footer,nav,.brand,.row,summary{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+    header{padding-block:1.3rem}nav{gap:clamp(1rem,3vw,2rem)}
+    nav a,footer a,.brand{color:inherit;text-decoration:none;font-size:.94rem;font-weight:550}
+    .brand{gap:.6rem;font-size:1.27rem;letter-spacing:-.04em;font-weight:750}
+    .brand svg{width:2rem;height:2rem;color:var(--link)}
+    picture,img{display:block;width:100%;height:auto}img{border-radius:1rem;border:1px solid #254056}
+    .intro{margin:1.5rem 0 1.45rem}
+    .eyebrow{display:block;margin:0;color:var(--link);font-size:.78rem;letter-spacing:.12em;font-weight:700;text-transform:uppercase}
+    h1,h2,h3,h4,p{margin:0}h1,h2,h3,h4{line-height:1.2;letter-spacing:-.035em}
+    h1{margin:.38rem 0 .6rem;font-size:clamp(1.65rem,4.5vw,2.3rem)}
+    .story{margin:0;max-width:55rem;color:var(--sub);font-size:1.06rem}
+    .actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.85rem}
+    .actions a{display:flex;align-items:center;gap:.85rem;padding:1.22rem 1rem;border:1px solid #29495c;background:#0e2536;border-radius:.85rem;color:inherit;text-decoration:none}
+    .actions a:hover,.actions a:focus-visible{border-color:var(--link);background:#123347}
+    .actions svg{flex:none;color:var(--link)}.actions svg:last-child{margin-left:auto;width:1.15rem}
+    .actions b{font-size:1.06rem;letter-spacing:-.02em}.actions small{display:block;color:var(--sub);line-height:1.45;margin-top:.18rem}
+    #games{margin-top:2.8rem;padding-block:1.8rem 1.1rem;border-top:1px solid var(--line)}
+    h2{font-size:1.5rem}.titles{display:flex;flex-wrap:wrap;list-style:none;gap:.3rem 1.5rem;color:var(--sub);padding:0;margin:.65rem 0 1.5rem}
+    .titles li{display:flex;gap:.55rem;align-items:center}.titles li:before{content:"";display:block;width:.38rem;height:.38rem;border-radius:50%;background:#e9ae63}
+    details{border-top:1px solid var(--line)}summary{cursor:pointer;list-style:none;font-weight:600;padding:1rem .15rem}summary::-webkit-details-marker{display:none}
+    summary:after{content:"+";font-size:1.4rem;color:var(--link);line-height:1}details[open] summary:after{content:"−"}summary:hover{color:var(--link)}
+    article{max-width:48rem;padding:.4rem .1rem 1.4rem;color:#d1e0eb}article p,ol{margin:.5rem 0 1rem}h3,h4{color:white;margin:1.5rem 0 .75rem}h4{font-size:1.15rem}
+    footer{padding-block:1rem 2.5rem;color:var(--sub);font-size:.92rem;flex-wrap:wrap}footer a{color:var(--link)}
+    @media(max-width:56rem){.actions{grid-template-columns:1fr}.actions a{padding:1rem 1.2rem}.actions small{font-size:.91rem}}
+    @media(max-width:35rem){header{gap:.5rem;padding-block:1rem}.brand{gap:.35rem;font-size:1.08rem}.brand svg{width:1.5rem}nav{gap:.85rem}nav a{font-size:.85rem}.titles{display:grid;grid-template-columns:1fr}.intro{margin:1.25rem 0}.story{font-size:1rem}#games{margin-top:2rem}img{aspect-ratio:16/9}footer{gap:.5rem}}
+    @media(max-width:21rem){header{flex-wrap:wrap}}
+    @media print{body{background:white;color:black}picture,nav,.actions svg{display:none}*{color:black!important}details article{display:block}}
+  </style>
+</head>
+<body id="aeon2418githubio">
+  <header>
+    <a href="#aeon2418githubio" class="brand"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20 12 3l10 17M6 14h12M9 20l3-5 3 5"/></svg>Aeon Flux</a>
+    <nav aria-label="Site"><a href="#games">Other games</a><a href="mailto:aeon2418@gmail.com?subject=VR%20game%20support">Contact</a></nav>
+  </header>
+  <main>
+    <picture>
+      <source media="(max-width:35rem)" srcset="/aeonvr-2027/cover-compact.png" width="800" height="450">
+      <img src="/aeonvr-2027/cover.png" width="3000" height="900" alt="Two virtual hands holding copper and teal grips, framing the AeonVR title">
+    </picture>
+    <div class="intro">
+      <p class="eyebrow">Meta Quest 3 &amp; 3S</p>
+      <h1>AeonVR Interaction Framework 2027</h1>
+      <p class="story">Cast a line beside a waterfall, line up a shot in billiards or play the 88-key piano. Explore 22 destinations with your Touch Plus controllers.</p>
+    </div>
+    <nav class="actions" aria-label="AeonVR help">
+      <a href="/aeonvr-2027/#support"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9q1-4 5-3h6q4-1 5 3l2 8q0 4-4 2l-3-4H9l-3 4q-4 2-4-2ZM6 10.5h4M8 8.5v4m7-1h.2m2-2h.2"/></svg><span><b>Game support</b><small>Controls, rooms and inventory</small></span><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+      <a href="/aeonvr-2027/#privacy"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6q0 7 8 11 8-4 8-11V5ZM8.5 11.5l2.5 2.5 4.5-5"/></svg><span><b>Privacy policy</b><small>Motion input and saved settings</small></span><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+      <a href="/aeonvr-2027/#delete"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M9 6V3h6v3M5 6l1.3 14q.1 1 1.2 1h9q1 0 1.2-1L19 6M10 10v7m4-7v7"/></svg><span><b>Delete your data</b><small>On your headset and by request</small></span><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+    </nav>
+    <section id="games" aria-labelledby="earlier">
+      <h2 id="earlier">Earlier VR games</h2>
+      <ul class="titles"><li>Laser Evader</li><li>Serenity of MindScape VR</li><li>Target VR</li><li>Laser Evader Remake</li></ul>
+      <details id="earlier-privacy">
+        <summary>Privacy policy for earlier games</summary>
+        <article>
+      <p><strong>Effective Date:</strong> [25/01/2025]</p>
+      <h4>1. Introduction</h4>
+      <p>Welcome to Feast &amp; Fiction Academy GAMES OVERALL Privacy policy for the following listed games:</p>
+      <ol><li>Laser Evader</li><li>Serenity of MindScape VR</li><li>Target VR</li><li>Laser Evader Remake</li></ol>
+      <p>These are the VR games that were developed using Unity engine. We are committed to protecting your privacy and ensuring that your personal information is handled in a safe and responsible manner. This Privacy Policy outlines how we collect, use, and protect your data.</p>
+      <h4>2. Data Collection</h4>
+      <p>We do not collect any personal information or registration data. The game is straightforward and direct; you simply open the game, and it starts automatically.</p>
+      <h4>3. Data Use</h4>
+      <p>Since we do not collect any personal information, there is no data to use for any purposes.</p>
+      <h4>4. Data Sharing</h4>
+      <p>We do not share any personal information with third parties, as we do not collect any personal information.</p>
+      <h4>5. Data Security</h4>
+      <p>The game once installed then it will be on your device and no data is collected or shared, so no need to worry about ways to protect your data from unauthorized access, alteration, disclosure, or destruction. Also however, no method of transmission over the internet or electronic storage is 100% secure.</p>
+      <h4>6. Data Deletion</h4>
+      <p>Since we do not collect any personal information, there is no data to delete.</p>
+      <h4>7. Changes to This Privacy Policy</h4>
+      <p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on our website here. You are advised to review this Privacy Policy periodically for any changes.</p>
+      <h4>8. Contact Us</h4>
+      <p>If you have any questions or concerns about this Privacy Policy, please contact us at <a href="mailto:aeon2418@gmail.com">aeon2418@gmail.com</a>.</p>
+        </article>
+      </details>
+      <details id="earlier-licence">
+        <summary>Ownership and licence for earlier games</summary>
+        <article>
+      <p>The VR/XR GAMES that were listed above are my own properties and no one allowed to use them for selling purposes, These are VR games where players navigate and evade laser traps, shoot targets, play piano and other general game explorations.</p>
+      <h4>MIT License</h4>
+      <p>Laser Evader XR License<br>2) Serenity of MindScape VR License<br>3) Target VR License</p>
+      <p>Copyright (c) 2025 [Aeon2418]</p>
+      <p>Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to use the Software for personal, non-commercial purposes only, subject to the following conditions:</p>
+      <p>The Software may not be sold, distributed, or sublicensed.</p>
+      <p>The Software may not be modified, merged, or published without prior written permission from the copyright holder.</p>
+      <p>Note: there might be some free or paid assets that has been used in the apps. All rights belong to their respective creators.</p>
+      <p>The Software is provided "as is", without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the Software or the use or other dealings in the Software.</p>
+        </article>
+      </details>
+    </section>
+  </main>
+  <footer><span>Aeon Flux · VR game support</span><a href="mailto:aeon2418@gmail.com">aeon2418@gmail.com</a></footer>
+</body>
+</html>
